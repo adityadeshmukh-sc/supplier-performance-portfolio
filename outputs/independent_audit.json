@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "scope": "Independent standard-library recalculation of every line from raw receipts and scenario from raw quotes/quantities; no pipeline imports or SQL reuse.",
+  "checks": {
+    "every_line_reconciles_to_raw_receipts": true,
+    "all_receipts_in_observation_cutoff": true,
+    "receipt_order_temporal_validity": true,
+    "overall_ordered_qty": true,
+    "overall_received_qty": true,
+    "overall_accepted_qty": true,
+    "overall_rejected_qty": true,
+    "overall_purchase_cost": true,
+    "overall_freight_cost": true,
+    "overall_inspection_cost": true,
+    "overall_landed_cost": true,
+    "overall_defect_handling_cost": true,
+    "overall_total_cost": true,
+    "overall_open_qty": true,
+    "overall_on_time": true,
+    "overall_in_full": true,
+    "overall_otif": true,
+    "overall_quality_otif": true,
+    "weighted_rejection_rate": true,
+    "completed_only_lead_time": true,
+    "scenario_same_sku_yields_quotes_capacity_concentration": true,
+    "scenario_raw_baseline_cost": true,
+    "scenario_raw_proposed_cost": true,
+    "scenario_raw_baseline_risk_proxy": true,
+    "scenario_raw_proposed_risk_proxy": true,
+    "scenario_demand_preserved": true,
+    "scenario_premium": true,
+    "scenario_risk_reduction": true,
+    "scenario_break_even": true,
+    "sensitivity_arithmetic": true,
+    "transfers_at_most_20_percentage_points": true
+  },
+  "important_limitations": [
+    "Synthetic supplier profiles are generator assumptions, not empirical evidence about countries or real suppliers.",
+    "The projected late-risk proxy uses line OTIF on expected accepted units; it is not observed late units or guaranteed avoided cost.",
+    "Scenario cost basis differs from historical received-unit spend; compare the scenario baseline only to the scenario proposal.",
+    "Strict quality OTIF requires every ordered unit accepted by due date and is not interchangeable with the unit rejection rate.",
+    "Partial implementation may retain baseline concentration breaches; validate concentration before placing orders."
+  ],
+  "recomputed": {
+    "historical_total_cost": 2523321.11,
+    "otif": 0.6033333333333334,
+    "scenario_cost_premium": 20310.659713238012,
+    "scenario_risk_proxy_reduction": 11773.763750588623
+  }
+}

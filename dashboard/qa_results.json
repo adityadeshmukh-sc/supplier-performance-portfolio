@@ -1,0 +1,5 @@
+{
+  "static_checks": "PASS: JavaScript syntax and execution; historical KPI reconciliation; supplier/category/date filters; weighted rates; empty states; source search; annual scenario outputs",
+  "browser_checks": "NOT RUN: Chromium could not launch inside the execution sandbox (setsockopt Operation not permitted; SIGTRAP).",
+  "rerun": "python dashboard/qa_dashboard.py"
+}

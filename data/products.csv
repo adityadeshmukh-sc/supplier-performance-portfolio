@@ -1,0 +1,25 @@
+product_id,product_name,category,criticality,base_price
+P001,Dinner plate,Kitchenware,High,4.5
+P002,Cereal bowl,Kitchenware,Standard,3.8
+P003,Stoneware mug,Kitchenware,Standard,3.2
+P004,Serving platter,Kitchenware,High,9.5
+P005,Pasta bowl,Kitchenware,Standard,5.1
+P006,Tea pot,Kitchenware,Standard,11.8
+P007,Woven basket,Storage,High,6.5
+P008,Stacking box,Storage,Standard,5.2
+P009,Drawer organiser,Storage,Standard,3.8
+P010,Laundry basket,Storage,High,12.6
+P011,Shoe rack,Storage,Standard,15.2
+P012,Lidded crate,Storage,Standard,8.1
+P013,Cotton towel,Textiles,High,5.8
+P014,Linen cushion,Textiles,Standard,7.2
+P015,Throw blanket,Textiles,Standard,14.5
+P016,Table runner,Textiles,High,6.3
+P017,Bath mat,Textiles,Standard,5.9
+P018,Duvet cover,Textiles,Standard,22.5
+P019,Desk lamp,Lighting,High,13.5
+P020,Floor lamp,Lighting,Standard,26.5
+P021,Pendant shade,Lighting,Standard,12.8
+P022,Wall light,Lighting,High,18.2
+P023,Bedside lamp,Lighting,Standard,14.9
+P024,LED lantern,Lighting,Standard,9.6

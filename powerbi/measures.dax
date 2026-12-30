@@ -1,0 +1,44 @@
+// Create the following calculated table with New table.
+Calendar =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "MonthNumber", MONTH ( [Date] ),
+    "MonthLabel", FORMAT ( [Date], "MMM yyyy" )
+)
+
+// Create EACH definition below separately with New measure.
+PO Lines = COUNTROWS ( Lines )
+Distinct Purchase Orders = DISTINCTCOUNT ( Lines[po_id] )
+Ordered Units = SUM ( Lines[ordered_qty] )
+Received Units = SUM ( Lines[received_qty] )
+Accepted Units = SUM ( Lines[accepted_qty] )
+Rejected Units = SUM ( Lines[rejected_qty] )
+Open Units = SUM ( Lines[open_qty] )
+First Receipt On Time Lines = SUM ( Lines[on_time] )
+In Full Lines = SUM ( Lines[in_full] )
+OTIF Lines = SUM ( Lines[otif] )
+Quality OTIF Lines = SUM ( Lines[quality_otif] )
+First Receipt On Time % = DIVIDE ( [First Receipt On Time Lines], [PO Lines] )
+In Full By Cutoff % = DIVIDE ( [In Full Lines], [PO Lines] )
+OTIF % = DIVIDE ( [OTIF Lines], [PO Lines] )
+Quality OTIF % = DIVIDE ( [Quality OTIF Lines], [PO Lines] )
+Rejection % = DIVIDE ( [Rejected Units], [Received Units] )
+Purchase Cost = SUM ( Lines[purchase_cost] )
+Freight Cost = SUM ( Lines[freight_cost] )
+Inspection Cost = SUM ( Lines[inspection_cost] )
+Landed Cost = SUM ( Lines[landed_cost] )
+Defect Handling Cost = SUM ( Lines[defect_handling_cost] )
+Total Modelled Cost = SUM ( Lines[total_cost] )
+Cost Per Accepted Unit = DIVIDE ( [Total Modelled Cost], [Accepted Units] )
+Completed Lines = COUNT ( Lines[lead_time_days] )
+Mean Lead Time Days = AVERAGE ( Lines[lead_time_days] )
+Lead Time SD Days =
+VAR Completed = FILTER ( Lines, NOT ISBLANK ( Lines[lead_time_days] ) )
+RETURN IF ( COUNTROWS ( Completed ) > 1, STDEVX.P ( Completed, Lines[lead_time_days] ) )
+// Use on a product × supplier matrix with dimension fields.
+// Supplier filters are removed from the denominator; product and date filters remain.
+Supplier Share of Product Units % =
+DIVIDE ( [Ordered Units], CALCULATE ( [Ordered Units], REMOVEFILTERS ( Suppliers ) ) )
+// This is a share of ordered units, not accepted units or spend.
+// It is a historical diagnostic, distinct from the scenario's expected-accepted-unit cap.

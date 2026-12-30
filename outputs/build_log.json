@@ -1,0 +1,55 @@
+{
+  "rows": 1200,
+  "receipts": 1431,
+  "overall": {
+    "line_count": 1200,
+    "ordered_qty": 237100.0,
+    "received_qty": 233123.0,
+    "accepted_qty": 225232.0,
+    "rejected_qty": 7891.0,
+    "open_qty": 3977.0,
+    "purchase_cost": 2393387.12,
+    "freight_cost": 104030.52,
+    "inspection_cost": 10121.469999999998,
+    "landed_cost": 2507539.1100000003,
+    "defect_handling_cost": 15782.0,
+    "total_cost": 2523321.1100000003,
+    "on_time_rate": 0.7691666666666667,
+    "in_full_rate": 0.9325,
+    "otif_rate": 0.6033333333333334,
+    "quality_otif_rate": 0.056666666666666664,
+    "rejection_rate": 0.03384908395996963,
+    "mean_lead_time_days": 30.803395889186774,
+    "lead_time_std_days": 11.323844017751068,
+    "effective_cost_per_accepted_unit": 11.203208735881226
+  },
+  "scenario": {
+    "name": "Capacity-constrained 20 percentage point transfer toward higher-OTIF suppliers",
+    "baseline": {
+      "cost": 2545885.1034208494,
+      "expected_accepted_qty": 229065.39828957545,
+      "ordered_qty": 237100.0,
+      "late_risk_units": 90554.6982305678
+    },
+    "proposed": {
+      "cost": 2566195.763134086,
+      "expected_accepted_qty": 229065.39828957545,
+      "ordered_qty": 235692.56593778238,
+      "late_risk_units": 78780.93447997911
+    },
+    "cost_premium": 20310.659713236615,
+    "cost_premium_pct": 0.007977838310906345,
+    "late_risk_units_reduced": 11773.763750588681,
+    "late_risk_reduction_pct": 0.1300182539464784,
+    "break_even_cost_per_late_risk_unit": 1.7250779057139731,
+    "validation": {
+      "demand_preserved_per_sku": true,
+      "capacity_respected": true,
+      "baseline_capacity_respected": true,
+      "eligibility_respected": true,
+      "multi_source_share_at_most_70pct": true,
+      "nonnegative_allocations": true,
+      "transfer_no_more_than_20_percentage_points": true
+    }
+  }
+}

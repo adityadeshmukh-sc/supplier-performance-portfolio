@@ -1,0 +1,1351 @@
+{
+  "status": "PASS",
+  "source": "/workspace/attachments/7351306c-a3e2-4433-bd44-5768e62c7253/Supplier_Performance_Portfolio (1).xlsx",
+  "fixed": "/workspace/supplier-performance/outputs/repair-v2/Supplier_Performance_Portfolio_FIXED.xlsx",
+  "checks": [
+    {
+      "name": "Sheet names and order preserved",
+      "passed": true,
+      "detail": [
+        "START HERE",
+        "KPI Summary",
+        "Supplier Scorecard",
+        "Monthly Trend",
+        "Purchasing Scenario",
+        "Suppliers",
+        "Products",
+        "Supplier Products",
+        "Purchase Orders",
+        "Receipts",
+        "PO Lines",
+        "Data Dictionary"
+      ]
+    },
+    {
+      "name": "Twelve sheets",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Ten native tables and exact ranges/headers preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Two native charts retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Scenario has no frozen or split panes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Scenario has no worksheet protection",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No external workbook links",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No formula error caches",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "All 20006 formula targets retained",
+      "passed": true,
+      "detail": 20006
+    },
+    {
+      "name": "All formulas use A1 rather than table/external bracket refs",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Formula caches all populated",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "All original formula cells still formulas",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Every formula baseline cache matches independent expected data",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "Source numeric/text inputs preserved apart from permitted clarifications",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "All date serials preserved as typed numeric values",
+      "passed": true,
+      "detail": {
+        "count": 6231,
+        "errors": []
+      }
+    },
+    {
+      "name": "Native charts have nonzero cached numeric series",
+      "passed": true,
+      "detail": [
+        0.4934497816593886,
+        0.8450704225352113,
+        0.5594713656387665,
+        0.821917808219178,
+        0.5412371134020618,
+        0.7924528301886793,
+        0.5085470085470085,
+        0.8484848484848485,
+        0.61,
+        0.63,
+        0.6,
+        0.58,
+        0.64,
+        0.59,
+        0.64,
+        0.57,
+        0.59,
+        0.62,
+        0.59,
+        0.58
+      ]
+    },
+    {
+      "name": "Monthly line chart retains twelve monthly observations",
+      "passed": true,
+      "detail": [
+        {
+          "file": "xl/drawings/charts/chart2.xml",
+          "line_chart": true,
+          "ranges": [
+            "'Monthly Trend'!$A$6:$A$17",
+            "'Monthly Trend'!$P$6:$P$17"
+          ],
+          "numeric_series": [
+            [
+              0.61,
+              0.63,
+              0.6,
+              0.58,
+              0.64,
+              0.59,
+              0.64,
+              0.57,
+              0.59,
+              0.62,
+              0.59,
+              0.58
+            ]
+          ],
+          "label_series": [
+            [
+              "2025-01",
+              "2025-02",
+              "2025-03",
+              "2025-04",
+              "2025-05",
+              "2025-06",
+              "2025-07",
+              "2025-08",
+              "2025-09",
+              "2025-10",
+              "2025-11",
+              "2025-12"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chart caches reconcile to their repaired worksheet data",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "failed": [],
+  "formula_boundary_samples": [
+    {
+      "sheet": "KPI Summary",
+      "cell": "E6",
+      "formula": "COUNTA('PO Lines'!$A$6:$A$1205)",
+      "value": 1200
+    },
+    {
+      "sheet": "KPI Summary",
+      "cell": "E8",
+      "formula": "IF(COUNT('PO Lines'!$T$6:$T$1205)=0,\"\",AVERAGE('PO Lines'!$T$6:$T$1205))",
+      "value": 0.6033333333333334
+    },
+    {
+      "sheet": "KPI Summary",
+      "cell": "E11",
+      "formula": "SUM('PO Lines'!$AC$6:$AC$1205)",
+      "value": 3977
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "C6",
+      "formula": "COUNTIF('PO Lines'!$C$6:$C$1205,$A6)",
+      "value": 229
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "C9",
+      "formula": "COUNTIF('PO Lines'!$C$6:$C$1205,$A9)",
+      "value": 73
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "C13",
+      "formula": "COUNTIF('PO Lines'!$C$6:$C$1205,$A13)",
+      "value": 66
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "D6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$L$6:$L$1205)",
+      "value": 45530
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "D9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$L$6:$L$1205)",
+      "value": 13900
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "D13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$L$6:$L$1205)",
+      "value": 13740
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "E6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$M$6:$M$1205)",
+      "value": 44946
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "E9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$M$6:$M$1205)",
+      "value": 13501
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "E13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$M$6:$M$1205)",
+      "value": 13678
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "F6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$N$6:$N$1205)",
+      "value": 43017
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "F9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$N$6:$N$1205)",
+      "value": 13385
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "F13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$N$6:$N$1205)",
+      "value": 13559
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "G6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$O$6:$O$1205)",
+      "value": 1929
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "G9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$O$6:$O$1205)",
+      "value": 116
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "G13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$O$6:$O$1205)",
+      "value": 119
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "H6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$AC$6:$AC$1205)",
+      "value": 584
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "H9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$AC$6:$AC$1205)",
+      "value": 399
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "H13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$AC$6:$AC$1205)",
+      "value": 62
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "I6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$W$6:$W$1205)",
+      "value": 288073.41
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "I9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$W$6:$W$1205)",
+      "value": 130815.27000000005
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "I13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$W$6:$W$1205)",
+      "value": 252055.66
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "J6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$X$6:$X$1205)",
+      "value": 20620.32
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "J9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$X$6:$X$1205)",
+      "value": 3618.7599999999993
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "J13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$X$6:$X$1205)",
+      "value": 4981.640000000002
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "K6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$Y$6:$Y$1205)",
+      "value": 1960.6999999999996
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "K9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$Y$6:$Y$1205)",
+      "value": 574.53
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "K13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$Y$6:$Y$1205)",
+      "value": 569.97
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "L6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$Z$6:$Z$1205)",
+      "value": 310654.42999999993
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "L9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$Z$6:$Z$1205)",
+      "value": 135008.55999999997
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "L13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$Z$6:$Z$1205)",
+      "value": 257607.27000000002
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "M6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$AA$6:$AA$1205)",
+      "value": 3858
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "M9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$AA$6:$AA$1205)",
+      "value": 232
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "M13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$AA$6:$AA$1205)",
+      "value": 238
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "N6",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$AB$6:$AB$1205)",
+      "value": 314512.42999999993
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "N9",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$AB$6:$AB$1205)",
+      "value": 135240.55999999997
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "N13",
+      "formula": "SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$AB$6:$AB$1205)",
+      "value": 257845.27000000002
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "O6",
+      "formula": "IF($C6=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$R$6:$R$1205)/$C6)",
+      "value": 0.6593886462882096
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "O9",
+      "formula": "IF($C9=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$R$6:$R$1205)/$C9)",
+      "value": 0.9315068493150684
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "O13",
+      "formula": "IF($C13=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$R$6:$R$1205)/$C13)",
+      "value": 0.9696969696969697
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "P6",
+      "formula": "IF($C6=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$S$6:$S$1205)/$C6)",
+      "value": 0.9475982532751092
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "P9",
+      "formula": "IF($C9=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$S$6:$S$1205)/$C9)",
+      "value": 0.958904109589041
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "P13",
+      "formula": "IF($C13=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$S$6:$S$1205)/$C13)",
+      "value": 0.9696969696969697
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "Q6",
+      "formula": "IF($C6=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$T$6:$T$1205)/$C6)",
+      "value": 0.49344978165938863
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "Q9",
+      "formula": "IF($C9=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$T$6:$T$1205)/$C9)",
+      "value": 0.821917808219178
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "Q13",
+      "formula": "IF($C13=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$T$6:$T$1205)/$C13)",
+      "value": 0.8484848484848485
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "R6",
+      "formula": "IF($C6=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$U$6:$U$1205)/$C6)",
+      "value": 0
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "R9",
+      "formula": "IF($C9=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$U$6:$U$1205)/$C9)",
+      "value": 0.2602739726027397
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "R13",
+      "formula": "IF($C13=0,\"\",SUMIF('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$U$6:$U$1205)/$C13)",
+      "value": 0.16666666666666666
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "S6",
+      "formula": "IF($E6=0,\"\",$G6/$E6)",
+      "value": 0.04291816846882926
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "S9",
+      "formula": "IF($E9=0,\"\",$G9/$E9)",
+      "value": 0.008591956151396192
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "S13",
+      "formula": "IF($E13=0,\"\",$G13/$E13)",
+      "value": 0.008700102354145343
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "T6",
+      "formula": "IF(COUNTIFS('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$S$6:$S$1205,1)=0,\"\",SUMIFS('PO Lines'!$V$6:$V$1205,'PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$S$6:$S$1205,1)/COUNTIFS('PO Lines'!$C$6:$C$1205,$A6,'PO Lines'!$S$6:$S$1205,1))",
+      "value": 37.11059907834101
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "T9",
+      "formula": "IF(COUNTIFS('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$S$6:$S$1205,1)=0,\"\",SUMIFS('PO Lines'!$V$6:$V$1205,'PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$S$6:$S$1205,1)/COUNTIFS('PO Lines'!$C$6:$C$1205,$A9,'PO Lines'!$S$6:$S$1205,1))",
+      "value": 14.371428571428572
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "T13",
+      "formula": "IF(COUNTIFS('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$S$6:$S$1205,1)=0,\"\",SUMIFS('PO Lines'!$V$6:$V$1205,'PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$S$6:$S$1205,1)/COUNTIFS('PO Lines'!$C$6:$C$1205,$A13,'PO Lines'!$S$6:$S$1205,1))",
+      "value": 14.515625
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "V6",
+      "formula": "IF($F6=0,\"\",$N6/$F6)",
+      "value": 7.311352023618568
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "V9",
+      "formula": "IF($F9=0,\"\",$N9/$F9)",
+      "value": 10.103889428464697
+    },
+    {
+      "sheet": "Supplier Scorecard",
+      "cell": "V13",
+      "formula": "IF($F13=0,\"\",$N13/$F13)",
+      "value": 19.016540305332253
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "B6",
+      "formula": "COUNTIF('PO Lines'!$K$6:$K$1205,$A6)",
+      "value": 100
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "B11",
+      "formula": "COUNTIF('PO Lines'!$K$6:$K$1205,$A11)",
+      "value": 100
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "B17",
+      "formula": "COUNTIF('PO Lines'!$K$6:$K$1205,$A17)",
+      "value": 100
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "C6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$L$6:$L$1205)",
+      "value": 19040
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "C11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$L$6:$L$1205)",
+      "value": 18880
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "C17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$L$6:$L$1205)",
+      "value": 17640
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "D6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$M$6:$M$1205)",
+      "value": 18340
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "D11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$M$6:$M$1205)",
+      "value": 18256
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "D17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$M$6:$M$1205)",
+      "value": 17455
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "E6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$N$6:$N$1205)",
+      "value": 17709
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "E11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$N$6:$N$1205)",
+      "value": 17705
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "E17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$N$6:$N$1205)",
+      "value": 16881
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "F6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$O$6:$O$1205)",
+      "value": 631
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "F11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$O$6:$O$1205)",
+      "value": 551
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "F17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$O$6:$O$1205)",
+      "value": 574
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "G6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$AC$6:$AC$1205)",
+      "value": 700
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "G11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$AC$6:$AC$1205)",
+      "value": 624
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "G17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$AC$6:$AC$1205)",
+      "value": 185
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "H6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$W$6:$W$1205)",
+      "value": 184240.89999999994
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "H11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$W$6:$W$1205)",
+      "value": 193795.03999999998
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "H17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$W$6:$W$1205)",
+      "value": 188700.71
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "I6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$X$6:$X$1205)",
+      "value": 8378.5
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "I11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$X$6:$X$1205)",
+      "value": 8135.8200000000015
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "I17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$X$6:$X$1205)",
+      "value": 7813.390000000002
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "J6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$Y$6:$Y$1205)",
+      "value": 815.5
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "J11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$Y$6:$Y$1205)",
+      "value": 801.4399999999998
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "J17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$Y$6:$Y$1205)",
+      "value": 793.41
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "K6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$Z$6:$Z$1205)",
+      "value": 193434.8999999999
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "K11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$Z$6:$Z$1205)",
+      "value": 202732.2999999999
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "K17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$Z$6:$Z$1205)",
+      "value": 197307.51000000004
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "L6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$AA$6:$AA$1205)",
+      "value": 1262
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "L11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$AA$6:$AA$1205)",
+      "value": 1102
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "L17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$AA$6:$AA$1205)",
+      "value": 1148
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "M6",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$AB$6:$AB$1205)",
+      "value": 194696.8999999999
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "M11",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$AB$6:$AB$1205)",
+      "value": 203834.2999999999
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "M17",
+      "formula": "SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$AB$6:$AB$1205)",
+      "value": 198455.51000000004
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "N6",
+      "formula": "IF($B6=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$R$6:$R$1205)/$B6)",
+      "value": 0.77
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "N11",
+      "formula": "IF($B11=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$R$6:$R$1205)/$B11)",
+      "value": 0.76
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "N17",
+      "formula": "IF($B17=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$R$6:$R$1205)/$B17)",
+      "value": 0.72
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "O6",
+      "formula": "IF($B6=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$S$6:$S$1205)/$B6)",
+      "value": 0.96
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "O11",
+      "formula": "IF($B11=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$S$6:$S$1205)/$B11)",
+      "value": 0.9
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "O17",
+      "formula": "IF($B17=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$S$6:$S$1205)/$B17)",
+      "value": 0.91
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "P6",
+      "formula": "IF($B6=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$T$6:$T$1205)/$B6)",
+      "value": 0.61
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "P11",
+      "formula": "IF($B11=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$T$6:$T$1205)/$B11)",
+      "value": 0.59
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "P17",
+      "formula": "IF($B17=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$T$6:$T$1205)/$B17)",
+      "value": 0.58
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "Q6",
+      "formula": "IF($B6=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$U$6:$U$1205)/$B6)",
+      "value": 0.03
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "Q11",
+      "formula": "IF($B11=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$U$6:$U$1205)/$B11)",
+      "value": 0.06
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "Q17",
+      "formula": "IF($B17=0,\"\",SUMIF('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$U$6:$U$1205)/$B17)",
+      "value": 0.02
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "R6",
+      "formula": "IF($D6=0,\"\",$F6/$D6)",
+      "value": 0.03440567066521265
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "R11",
+      "formula": "IF($D11=0,\"\",$F11/$D11)",
+      "value": 0.030181858019281332
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "R17",
+      "formula": "IF($D17=0,\"\",$F17/$D17)",
+      "value": 0.032884560297908906
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "S6",
+      "formula": "IF(COUNTIFS('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$S$6:$S$1205,1)=0,\"\",SUMIFS('PO Lines'!$V$6:$V$1205,'PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$S$6:$S$1205,1)/COUNTIFS('PO Lines'!$K$6:$K$1205,$A6,'PO Lines'!$S$6:$S$1205,1))",
+      "value": 31.947916666666668
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "S11",
+      "formula": "IF(COUNTIFS('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$S$6:$S$1205,1)=0,\"\",SUMIFS('PO Lines'!$V$6:$V$1205,'PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$S$6:$S$1205,1)/COUNTIFS('PO Lines'!$K$6:$K$1205,$A11,'PO Lines'!$S$6:$S$1205,1))",
+      "value": 30.333333333333332
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "S17",
+      "formula": "IF(COUNTIFS('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$S$6:$S$1205,1)=0,\"\",SUMIFS('PO Lines'!$V$6:$V$1205,'PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$S$6:$S$1205,1)/COUNTIFS('PO Lines'!$K$6:$K$1205,$A17,'PO Lines'!$S$6:$S$1205,1))",
+      "value": 30.45054945054945
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "U6",
+      "formula": "IF($E6=0,\"\",$M6/$E6)",
+      "value": 10.994234569992654
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "U11",
+      "formula": "IF($E11=0,\"\",$M11/$E11)",
+      "value": 11.512809940694714
+    },
+    {
+      "sheet": "Monthly Trend",
+      "cell": "U17",
+      "formula": "IF($E17=0,\"\",$M17/$E17)",
+      "value": 11.756146555298859
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "D13",
+      "formula": "SUM('Purchasing Scenario'!$O$22:$O$67)",
+      "value": 2545885.1034212713
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "D15",
+      "formula": "D14-D13",
+      "value": 20310.659713479225
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "D18",
+      "formula": "COUNTIF('Purchasing Scenario'!$S$22:$S$67,\"EXCEEDS\")+COUNTIF('Purchasing Scenario'!$T$22:$T$67,\"EXCEEDS\")",
+      "value": 0
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "L22",
+      "formula": "$I22+$D$5*($J22-$I22)",
+      "value": 5397.1482173919
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "L44",
+      "formula": "$I44+$D$5*($J44-$I44)",
+      "value": 4857.8994148582
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "L67",
+      "formula": "$I67+$D$5*($J67-$I67)",
+      "value": 9383.7502473778
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "M22",
+      "formula": "$L22/$E22",
+      "value": 5639.171113438799
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "M44",
+      "formula": "$L44/$E44",
+      "value": 4900.000000240264
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "M67",
+      "formula": "$L67/$E67",
+      "value": 9809.999999635984
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "N22",
+      "formula": "$L22/$H22",
+      "value": 0.5581047608972565
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "N44",
+      "formula": "$L44/$H44",
+      "value": 0.4622468945065824
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "N67",
+      "formula": "$L67/$H67",
+      "value": 1
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "O22",
+      "formula": "$I22*$K22",
+      "value": 37042.50634094672
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "O44",
+      "formula": "$I44*$K44",
+      "value": 27680.52644983306
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "O67",
+      "formula": "$I67*$K67",
+      "value": 96205.69950546652
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "P22",
+      "formula": "$L22*$K22",
+      "value": 27270.108579691405
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "P44",
+      "formula": "$L44*$K44",
+      "value": 44037.20117018933
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "P67",
+      "formula": "$L67*$K67",
+      "value": 96205.69950546652
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "Q22",
+      "formula": "$I22*(1-$F22)",
+      "value": 3713.6446819089965
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "Q44",
+      "formula": "$I44*(1-$F44)",
+      "value": 543.7805216434663
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "Q67",
+      "formula": "$I67*(1-$F67)",
+      "value": 4611.672130562685
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "R22",
+      "formula": "$L22*(1-$F22)",
+      "value": 2733.926607717323
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "R44",
+      "formula": "$L44*(1-$F44)",
+      "value": 865.1053753418855
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "R67",
+      "formula": "$L67*(1-$F67)",
+      "value": 4611.672130562685
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "S22",
+      "formula": "IF($M22<=$G22+0.000001,\"OK\",\"EXCEEDS\")",
+      "value": "OK"
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "S44",
+      "formula": "IF($M44<=$G44+0.000001,\"OK\",\"EXCEEDS\")",
+      "value": "OK"
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "S67",
+      "formula": "IF($M67<=$G67+0.000001,\"OK\",\"EXCEEDS\")",
+      "value": "OK"
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "T22",
+      "formula": "IF($D22=1,\"Exempt\",IF($N22<=0.700001,\"OK\",\"EXCEEDS\"))",
+      "value": "OK"
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "T44",
+      "formula": "IF($D44=1,\"Exempt\",IF($N44<=0.700001,\"OK\",\"EXCEEDS\"))",
+      "value": "OK"
+    },
+    {
+      "sheet": "Purchasing Scenario",
+      "cell": "T67",
+      "formula": "IF($D67=1,\"Exempt\",IF($N67<=0.700001,\"OK\",\"EXCEEDS\"))",
+      "value": "Exempt"
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "M6",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A6,'Receipts'!$D$6:$D$1436)",
+      "value": 160
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "M605",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A605,'Receipts'!$D$6:$D$1436)",
+      "value": 240
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "M1205",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A1205,'Receipts'!$D$6:$D$1436)",
+      "value": 80
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "N6",
+      "formula": "$M6-$O6",
+      "value": 151
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "N605",
+      "formula": "$M605-$O605",
+      "value": 229
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "N1205",
+      "formula": "$M1205-$O1205",
+      "value": 76
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "O6",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A6,'Receipts'!$E$6:$E$1436)",
+      "value": 9
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "O605",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A605,'Receipts'!$E$6:$E$1436)",
+      "value": 11
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "O1205",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A1205,'Receipts'!$E$6:$E$1436)",
+      "value": 4
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "P6",
+      "formula": "SUMIFS('Receipts'!$D$6:$D$1436,'Receipts'!$B$6:$B$1436,$A6,'Receipts'!$C$6:$C$1436,\"<=\"&$J6)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "P605",
+      "formula": "SUMIFS('Receipts'!$D$6:$D$1436,'Receipts'!$B$6:$B$1436,$A605,'Receipts'!$C$6:$C$1436,\"<=\"&$J605)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "P1205",
+      "formula": "SUMIFS('Receipts'!$D$6:$D$1436,'Receipts'!$B$6:$B$1436,$A1205,'Receipts'!$C$6:$C$1436,\"<=\"&$J1205)",
+      "value": 80
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Q6",
+      "formula": "$P6-SUMIFS('Receipts'!$E$6:$E$1436,'Receipts'!$B$6:$B$1436,$A6,'Receipts'!$C$6:$C$1436,\"<=\"&$J6)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Q605",
+      "formula": "$P605-SUMIFS('Receipts'!$E$6:$E$1436,'Receipts'!$B$6:$B$1436,$A605,'Receipts'!$C$6:$C$1436,\"<=\"&$J605)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Q1205",
+      "formula": "$P1205-SUMIFS('Receipts'!$E$6:$E$1436,'Receipts'!$B$6:$B$1436,$A1205,'Receipts'!$C$6:$C$1436,\"<=\"&$J1205)",
+      "value": 76
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "R6",
+      "formula": "--(COUNTIFS('Receipts'!$B$6:$B$1436,$A6,'Receipts'!$C$6:$C$1436,\"<=\"&$J6)>0)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "R605",
+      "formula": "--(COUNTIFS('Receipts'!$B$6:$B$1436,$A605,'Receipts'!$C$6:$C$1436,\"<=\"&$J605)>0)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "R1205",
+      "formula": "--(COUNTIFS('Receipts'!$B$6:$B$1436,$A1205,'Receipts'!$C$6:$C$1436,\"<=\"&$J1205)>0)",
+      "value": 1
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "S6",
+      "formula": "--($M6>=$L6)",
+      "value": 1
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "S605",
+      "formula": "--($M605>=$L605)",
+      "value": 1
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "S1205",
+      "formula": "--($M1205>=$L1205)",
+      "value": 1
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "T6",
+      "formula": "--($P6>=$L6)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "T605",
+      "formula": "--($P605>=$L605)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "T1205",
+      "formula": "--($P1205>=$L1205)",
+      "value": 1
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "U6",
+      "formula": "--($Q6>=$L6)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "U605",
+      "formula": "--($Q605>=$L605)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "U1205",
+      "formula": "--($Q1205>=$L1205)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "W6",
+      "formula": "$M6*SUMIF('Purchase Orders'!$A$6:$A$1205,$A6,'Purchase Orders'!$H$6:$H$1205)",
+      "value": 691.2
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "W605",
+      "formula": "$M605*SUMIF('Purchase Orders'!$A$6:$A$1205,$A605,'Purchase Orders'!$H$6:$H$1205)",
+      "value": 2224.7999999999997
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "W1205",
+      "formula": "$M1205*SUMIF('Purchase Orders'!$A$6:$A$1205,$A1205,'Purchase Orders'!$H$6:$H$1205)",
+      "value": 746.4
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "X6",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A6,'Receipts'!$F$6:$F$1436)",
+      "value": 68.8
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "X605",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A605,'Receipts'!$F$6:$F$1436)",
+      "value": 120
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "X1205",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A1205,'Receipts'!$F$6:$F$1436)",
+      "value": 40
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Y6",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A6,'Receipts'!$G$6:$G$1436)",
+      "value": 7
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Y605",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A605,'Receipts'!$G$6:$G$1436)",
+      "value": 9
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Y1205",
+      "formula": "SUMIF('Receipts'!$B$6:$B$1436,$A1205,'Receipts'!$G$6:$G$1436)",
+      "value": 5
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Z6",
+      "formula": "$W6+$X6+$Y6",
+      "value": 767
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Z605",
+      "formula": "$W605+$X605+$Y605",
+      "value": 2353.7999999999997
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "Z1205",
+      "formula": "$W1205+$X1205+$Y1205",
+      "value": 791.4
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AA6",
+      "formula": "$O6*2",
+      "value": 18
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AA605",
+      "formula": "$O605*2",
+      "value": 22
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AA1205",
+      "formula": "$O1205*2",
+      "value": 8
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AB6",
+      "formula": "$Z6+$AA6",
+      "value": 785
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AB605",
+      "formula": "$Z605+$AA605",
+      "value": 2375.7999999999997
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AB1205",
+      "formula": "$Z1205+$AA1205",
+      "value": 799.4
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AC6",
+      "formula": "MAX(0,$L6-$M6)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AC605",
+      "formula": "MAX(0,$L605-$M605)",
+      "value": 0
+    },
+    {
+      "sheet": "PO Lines",
+      "cell": "AC1205",
+      "formula": "MAX(0,$L1205-$M1205)",
+      "value": 0
+    }
+  ],
+  "limitations": [
+    "Read-only OOXML audit verifies saved results, structure and references. Native Microsoft Excel behavior is not independently tested by this script."
+  ]
+}

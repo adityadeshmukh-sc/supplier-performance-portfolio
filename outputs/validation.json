@@ -1,0 +1,25 @@
+{
+  "historical": {
+    "1200_unique_po_lines": true,
+    "receipt_ids_unique": true,
+    "receipt_foreign_keys": true,
+    "receipts_not_over_ordered": true,
+    "rejections_valid": true,
+    "cohort_12_months": true,
+    "all_generated_receipts_within_cutoff": true,
+    "receipt_dates_after_order": true,
+    "cost_identity": true,
+    "otif_implies_on_time_and_in_full": true,
+    "quality_otif_implies_otif": true,
+    "sql_python_supplier_reconciliation": true
+  },
+  "scenario": {
+    "demand_preserved_per_sku": true,
+    "capacity_respected": true,
+    "baseline_capacity_respected": true,
+    "eligibility_respected": true,
+    "multi_source_share_at_most_70pct": true,
+    "nonnegative_allocations": true,
+    "transfer_no_more_than_20_percentage_points": true
+  }
+}

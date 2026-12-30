@@ -1,0 +1,25 @@
+product_id,product_name,category,criticality,supplier_count,largest_supplier_id,largest_spend_share,total_purchase_cost,single_source
+P001,Dinner plate,Kitchenware,High,2,S01,0.7337775313440887,43193.95,False
+P002,Cereal bowl,Kitchenware,Standard,2,S01,0.7168160296700985,37662.16,False
+P003,Stoneware mug,Kitchenware,Standard,2,S01,0.6649541572274874,32634.370000000003,False
+P004,Serving platter,Kitchenware,High,2,S01,0.7420000617682929,90013.81999999999,False
+P005,Pasta bowl,Kitchenware,Standard,2,S01,0.6448685053538967,48931.65,False
+P006,Tea pot,Kitchenware,Standard,1,S01,1.0,109336.72,True
+P007,Woven basket,Storage,High,2,S03,0.8231419689133266,58820.06,False
+P008,Stacking box,Storage,Standard,2,S03,0.796296610065063,51937.28,False
+P009,Drawer organiser,Storage,Standard,2,S03,0.7411787855935771,35776.82,False
+P010,Laundry basket,Storage,High,2,S03,0.6619862593602693,120732.37,False
+P011,Shoe rack,Storage,Standard,2,S03,0.7337909939077062,135966.85,False
+P012,Lidded crate,Storage,Standard,2,S03,0.7195262711873482,84029.51000000001,False
+P013,Cotton towel,Textiles,High,2,S05,0.6417487118902975,54021.02,False
+P014,Linen cushion,Textiles,Standard,2,S05,0.5191880151736178,67762.35,False
+P015,Throw blanket,Textiles,Standard,2,S05,0.6737592958404304,136707.65,False
+P016,Table runner,Textiles,High,2,S05,0.5378229079561578,61443.98,False
+P017,Bath mat,Textiles,Standard,2,S05,0.7026574774665363,59778.869999999995,False
+P018,Duvet cover,Textiles,Standard,2,S05,0.6418922019806063,226613.44,False
+P019,Desk lamp,Lighting,High,2,S07,0.7395181736604587,128645.51999999999,False
+P020,Floor lamp,Lighting,Standard,2,S07,0.7524056608949978,264262.1,False
+P021,Pendant shade,Lighting,Standard,2,S07,0.7090824295918908,132340.58000000002,False
+P022,Wall light,Lighting,High,2,S07,0.6094788488024836,178233.88,False
+P023,Bedside lamp,Lighting,Standard,2,S07,0.6872787900817922,143935.68,False
+P024,LED lantern,Lighting,Standard,1,S07,1.0,90606.49,True
